@@ -1,0 +1,8 @@
+{
+  "name": "TalentFlow",
+  "description": "Student simulation of a recruitment management system with requisitions, candidate tracking, interview feedback, offers, and live reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
